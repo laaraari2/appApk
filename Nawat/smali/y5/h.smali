@@ -1,0 +1,34 @@
+.class public interface abstract Ly5/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Ly5/h;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ly5/d;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ly5/d;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Ly5/h;->a:Ly5/h;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a(Landroid/net/Uri;Lr4/q1;Ljava/util/List;Lr6/j0;Ljava/util/Map;Lw4/m;Ls4/u1;)Ly5/j;
+.end method

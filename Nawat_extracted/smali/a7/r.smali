@@ -1,0 +1,28 @@
+.class public final La7/r;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lcom/google/android/gms/common/api/internal/y;
+
+.field public final b:I
+
+.field public final c:Lz6/e;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/common/api/internal/y;ILz6/e;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, La7/r;->a:Lcom/google/android/gms/common/api/internal/y;
+
+    iput p2, p0, La7/r;->b:I
+
+    iput-object p3, p0, La7/r;->c:Lz6/e;
+
+    return-void
+.end method

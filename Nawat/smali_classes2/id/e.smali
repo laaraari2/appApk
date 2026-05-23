@@ -1,0 +1,36 @@
+.class public final synthetic Lid/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic q:Lid/c$h;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lid/c$h;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lid/e;->q:Lid/c$h;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lid/e;->q:Lid/c$h;
+
+    invoke-static {v0}, Lid/c$h;->c(Lid/c$h;)V
+
+    return-void
+.end method

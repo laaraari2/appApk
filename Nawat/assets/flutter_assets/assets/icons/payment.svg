@@ -1,0 +1,10 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M3.75 20.885H20.25" stroke="#788691" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M3.75 17.9153H20.25" stroke="#788691" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <mask id="mask0_9254_68342" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="3" y="3" width="18" height="13">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M3 4.60516C3 4.05288 3.44772 3.60516 4 3.60516H20C20.5523 3.60516 21 4.05288 21 4.60516V14.6052C21 15.1575 20.5523 15.6052 20 15.6052H4C3.44772 15.6052 3 15.1575 3 14.6052V4.60516ZM19 5.60516H16.0495C16.3015 7.11548 17.4897 8.30362 19 8.55567V5.60516ZM7.95051 13.6052H5V10.6547C6.51032 10.9067 7.69846 12.0949 7.95051 13.6052ZM19 10.6547V13.6052H16.0495C16.3015 12.0949 17.4897 10.9067 19 10.6547ZM7.87445 5.60516C7.51338 7.01259 6.40743 8.11854 5 8.47961V5.60516H7.87445ZM10 9.60516C10 8.50059 10.8954 7.60516 12 7.60516C13.1046 7.60516 14 8.50059 14 9.60516C14 10.7098 13.1046 11.6052 12 11.6052C10.8954 11.6052 10 10.7098 10 9.60516Z" fill="#121331"/>
+    </mask>
+    <g mask="url(#mask0_9254_68342)">
+        <path d="M20 4.60516H4V14.6052H20V4.60516Z" fill="#788691" stroke="#788691" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>

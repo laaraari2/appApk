@@ -1,0 +1,42 @@
+.class public final synthetic Lle/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic q:Lio/flutter/plugins/firebase/messaging/e;
+
+.field public final synthetic r:Lw7/m;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lio/flutter/plugins/firebase/messaging/e;Lw7/m;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lle/f;->q:Lio/flutter/plugins/firebase/messaging/e;
+
+    iput-object p2, p0, Lle/f;->r:Lw7/m;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lle/f;->q:Lio/flutter/plugins/firebase/messaging/e;
+
+    iget-object v1, p0, Lle/f;->r:Lw7/m;
+
+    invoke-static {v0, v1}, Lio/flutter/plugins/firebase/messaging/e;->p(Lio/flutter/plugins/firebase/messaging/e;Lw7/m;)V
+
+    return-void
+.end method

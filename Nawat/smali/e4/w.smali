@@ -1,0 +1,47 @@
+.class public abstract Le4/w;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Le4/w$a;,
+        Le4/w$b;,
+        Le4/w$c;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a()Le4/w$a;
+    .locals 1
+
+    .line 1
+    new-instance v0, Le4/m$b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Le4/m$b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract b()Le4/w$b;
+.end method
+
+.method public abstract c()Le4/w$c;
+.end method
